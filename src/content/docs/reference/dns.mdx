@@ -79,7 +79,7 @@ The individual transport implementations are freely available for use, though th
 
 Before using any form of transport, the query must first be encoded into a caller-provided buffer.
 
-Here's a modified example from the `dnsLookupIp`'s code. It's recommended to read the documentation for [dnsEncodeQuery]() (and probably RFC 1035 in general) as it provides a large level of flexiblity for forming a query:
+Here's a modified example from the `dnsLookupIp`'s code. It's recommended to read the documentation for [dnsEncodeQuery](https://juptune.github.io/juptune-api-docs/api-reference/latest/juptune/dns/encoding/aliases/dnsEncodeQuery/) (and probably RFC 1035 in general) as it provides a large level of flexiblity for forming a query:
 
 ```d
 import juptune.data  : MemoryWriter;
@@ -167,7 +167,7 @@ const responseSlice = readBuffer[0..readBufferBytesUsed];
 
 After encoding a query with `dnsEncodeQuery`, and getting a response via one of the above transports, we now need to decode the response.
 
-Here's a modified version used by `dnsLookupIp` - again it's wise to give the documentation for [dnsDecodeResponse]() a lookover as well:
+Here's a modified version used by `dnsLookupIp` - again it's wise to give the documentation for [dnsDecodePayload](https://juptune.github.io/juptune-api-docs/api-reference/latest/juptune/dns/encoding/aliases/dnsDecodePayload/) a lookover as well:
 
 ```d
 import juptune.core.util : Result;
